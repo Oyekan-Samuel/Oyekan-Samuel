@@ -61,3 +61,11 @@ Tools: Microsoft Excel | Power Query | Power BI | DAX
 - Data-Driven Decision Making
 - Business Performance Analysis
 - Continuous Learning and Professional Development
+
+Connect With Me
+
+**LinkedIn:**
+
+**Notion Portfolio:**
+
+**GitHub:** You're already viewing my GitHub profile!
