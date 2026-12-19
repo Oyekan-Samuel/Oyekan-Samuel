@@ -62,7 +62,7 @@ Tools: Microsoft Excel | Power Query | Power BI | DAX
 - Business Performance Analysis
 - Continuous Learning and Professional Development
 
-Connect With Me
+## Connect With Me
 
 **LinkedIn:**
 
