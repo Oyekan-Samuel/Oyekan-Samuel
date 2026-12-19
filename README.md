@@ -40,3 +40,16 @@ I am continuously developing my analytical skills through practical projects, ha
 - DAX
 - Python
 - Google Forms
+
+## Featured Projects
+**01 | FOOD CONSUMPTION & EATING HABITS ANALYSIS**
+
+An exploratory analysis of food consumption patterns, spending behavior, food affordability, nutritional awareness and healthy eating habits.
+
+Tools: Microsoft Excel | Power Query | Power BI | DAX | Google Forms
+
+**02 | SALES PERFORMANCE ANALYSIS**
+
+An analysis of sales performance, customer activity, order trends and product performance to uncover meaningful business insights.
+
+Tools: Microsoft Excel | Power Query | Power BI | DAX
